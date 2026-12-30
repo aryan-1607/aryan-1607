@@ -7,7 +7,8 @@ B.Tech CSE, NIT Uttarakhand (2024–2028)
 
 
 </div>
-- 🔭 I’m currently working on [vyapaar-flow](https://vyapaar-flow-phi.vercel.app/)
+
+- 🔭I’m currently working on [vyapaar-flow](https://vyapaar-flow-phi.vercel.app/)
 
 - 🌱 I’m currently learning **LLM fine-tuning and DSA**
 
