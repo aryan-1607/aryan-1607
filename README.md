@@ -2,14 +2,26 @@
 
 
 
-## 📊 GitHub Stats & Trophies
+
+
+
+## 🔗 Connect with Me
 <p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=aryan-1607&theme=dracula&radius=10" alt="aryan-1607's Activity Graph" />
+  <a href="https://wa.me/918570988773">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:aryanshonak16@gmail.com">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
+  </a>
 </p>
 
+# 🚀 Featured Projects
 
-# 💻 Tech Stack
-
+| Project | What it does |
+|---|---|
+| 🛒 [**VyaparFlow AI**](https://github.com/aryan-1607/vyapaar-flow) *(in progress)*<br>[🔗 Live demo](https://vyapaar-flow-phi.vercel.app/) | Multi-tenant Order & Inventory SaaS for small retail and wholesale businesses in India.<br>Includes tenant isolation, role-based access, an inventory stock ledger and transaction-safe orders. |
+| 🛡️ [**FL-IDS**](https://github.com/aryan-1607/Federated-Learning---Intrusion-Detection-System) | Federated learning intrusion detection that studies how aggregation strategies hold up against malicious clients.<br>Compares FedAvg, Multi-Krum, Trimmed Mean and a Trust-Aware aggregator under Label Flip, Gradient Scaling, LIE and Min-Max attacks. |
+| 💳 [**Credit Card Fraud Detection**](https://github.com/aryan-1607/Machine-Learning-Project-Credit-Card-Fraud-Detection-System) | Web app that classifies fraudulent card transactions using machine learning.<br>Comes with a dark-themed UI and an analytics dashboard to explore the results. |
 ## 🧑‍💻 Languages
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
 
@@ -35,26 +47,14 @@
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 </p>
 
+## 📊 GitHub Contribution Graph
 <p align="center">
-  <a href="https://github.com/aryan-1607">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=aryan-1607&langs_count=8&layout=compact&theme=dracula&border_radius=10" alt="Top Languages" />
-  </a>
+  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=aryan-1607&theme=dracula&radius=10" alt="aryan-1607's Activity Graph" />
 </p>
-
-## 🔗 Connect with Me
-<p align="center">
-  <a href="https://wa.me/918570988773">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" />
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:aryanshonak16@gmail.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
-  </a>
-</p>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/light.svg" />
-  <img alt="Breakout Game" src="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
 </picture>
 
 
