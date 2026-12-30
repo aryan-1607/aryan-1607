@@ -15,7 +15,15 @@ B.Tech CSE, NIT Uttarakhand (2024–2028)
 
 ---
 ## 💫 About Me:
-🔭 I’m currently working on vyapaar-flow<br><br>🌱 I’m currently learning LLM fine-tuning and DSA<br><br>👯 I’m looking to collaborate on vyapaar-flow<br><br>💬 Ask me about Full Stack and development<br><br>📫 How to reach me 
+- 🔭 I’m currently working on [vyapaar-flow](https://vyapaar-flow-phi.vercel.app/)
+
+- 🌱 I’m currently learning **LLM fine-tuning and DSA**
+
+- 👯 I’m looking to collaborate on [vyapaar-flow](https://vyapaar-flow-phi.vercel.app/)
+
+- 💬 Ask me about **Full Stack and development**
+
+- 📫 How to reach me **aryanshonak16@gmail.com**
 
 
 ## 🌐 Socials:
