@@ -1,7 +1,15 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Aryan%20Sharma&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Aspiring%20Software%20Developer&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
 
 
+- 🔭 I’m currently working on [vyapaar-flow](https://vyapaar-flow-phi.vercel.app/)
 
+- 🌱 I’m currently learning **LLM fine-tuning and DSA**
+
+- 👯 I’m looking to collaborate on [vyapaar-flow](https://vyapaar-flow-phi.vercel.app/)
+
+- 💬 Ask me about **Full Stack and development**
+
+- 📫 How to reach me **aryanshonak16@gmail.com**
 
 
 
