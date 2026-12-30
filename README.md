@@ -15,7 +15,6 @@ B.Tech CSE, NIT Uttarakhand (2024–2028)
 
 - 💬 Ask me about **Full Stack and development**
 
-- 📫 How to reach me **aryanshonak16@gmail.com**
 
 
 
