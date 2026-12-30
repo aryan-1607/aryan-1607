@@ -1,6 +1,12 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Aryan%20Sharma&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Aspiring%20Software%20Developer&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
 
+<div align="center">
 
+
+B.Tech CSE, NIT Uttarakhand (2024–2028)
+
+
+</div>
 - 🔭 I’m currently working on [vyapaar-flow](https://vyapaar-flow-phi.vercel.app/)
 
 - 🌱 I’m currently learning **LLM fine-tuning and DSA**
@@ -14,13 +20,11 @@
 
 
 ## 🔗 Connect with Me
-<p align="center">
-  <a href="https://wa.me/918570988773">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" />
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:aryanshonak16@gmail.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
-  </a>
+<p >
+  
+[![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryanshonak16@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-111111?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/aryanshonak16/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-111111?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/aryansh9kfb)
 </p>
 
 # 🚀 Featured Projects
